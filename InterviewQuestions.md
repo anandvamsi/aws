@@ -269,3 +269,26 @@ Flipkart won't just test you; it'll expose the cracks in your production mindset
 
 🚨 It isn't about memorizing answers. It's how you think under pressure. We run a mock in this exact format, work through 300+ outages, and rebuild your answers to senior level. You leave with a gap list and a plan.
 ```
+
+## Interview at google for SRE
+```bash
+Site Reliability Engineer Interview at Google
+Round 1: Systems & Design
+1. Design a globally distributed service with SLOs and an error budget.
+2. How do you design a system where any single data center can be drained in minutes?
+3. Design load balancing across regions that fails over automatically.
+4. How would you design monitoring where any engineer can trace a request across hundreds of services?
+5. Design a rollout with automated canary analysis across thousands of servers.
+6. How do you design for graceful degradation so core features survive dependency failures?
+
+Round 2: RCA & Troubleshooting
+1. Latency rises for one geography only. How do you narrow it down?
+2. A canary passes automated analysis but a user metric degrades later. What was missed?
+3. A dependency of a dependency is slow and the failure cascades up. How do you find the root?
+4. A datacenter drain is stuck at 80%. What do you investigate?
+
+Round 3: Leadership & Judgement
+1. How do you decide when to spend error budget and when to freeze releases?
+2. Tell me about pushing back on a launch for reliability.
+3. How do you run a postmortem that leads to real systemic change?
+```
