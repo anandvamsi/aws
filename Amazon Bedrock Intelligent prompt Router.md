@@ -2,7 +2,7 @@
 # Amazon Bedrock Intelligent prompt Router
 
 
-  <img src="AmazonRouter.png" width="600">
+  <img src="router.jfif" width="600">
 
 
 
